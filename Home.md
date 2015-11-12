@@ -8,3 +8,6 @@ User user = (User) session.createCriteria(User.class)
                 .setFetchMode("permissions", FetchMode.JOIN)
                 .add( Restrictions.idEq(userId) )
                 .uniqueResult();
+
+
+**statelesssession** which doesnot implement firstlevel cache
